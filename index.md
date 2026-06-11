@@ -81,4 +81,4 @@ page.
 
 ## Support
 
-Questions, bugs, or feature requests: **davidcslee1990@gmail.com**
+Questions, bugs, or feature requests: **support@wayfindertechnologies.com**
